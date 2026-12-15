@@ -31,9 +31,6 @@ for(const list of document.querySelectorAll('[data-board]')){
   const link=document.querySelector('nav a[href="#'+key+'"]')
   if(link)link.hidden=!items.length
   if(key==='stories'&&items.length){
-   $('h1').textContent=items[0].title
-   $('.hero p').textContent=items[0].excerpt
-   if(items[0].imageKey)$('.hero img').src='/media/'+items[0].imageKey.split('/').map(encodeURIComponent).join('/')
    for(const tag of new Set(['전체',...items.map(x=>x.category).filter(Boolean)])){
     const b=node('button',tag)
     b.setAttribute('aria-pressed',tag==='전체')
@@ -73,6 +70,11 @@ for(const list of document.querySelectorAll('[data-board]')){
     }
     if(key==='stories'&&!index)$('#read').onclick=e=>{e.preventDefault();open.click()}
     box.append(open,node('p',item.excerpt))
+    if(item.publishedAt){
+     const d=new Date(item.publishedAt),time=node('time',d.getFullYear()+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+String(d.getDate()).padStart(2,'0'))
+     time.dateTime=d.toISOString().slice(0,10)
+     box.append(time)
+    }
    }else box.append(node('h3',item.title),node('p',item.excerpt))
    list.append(box)
   })
