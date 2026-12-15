@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "slug": "slowpaper",
+  "name": "슬로페이퍼",
+  "version": "1.0.0",
+  "description": "책을 고르는 손이 잠깐 멈추는 곳. 창가의 작은 의자에서 본 동네의 오후.",
+  "category": "media",
+  "source_root": ".",
+  "default_ref": "main",
+  "manifest_path": "joripspace-template.json"
+}
