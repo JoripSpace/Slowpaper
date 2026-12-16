@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
+  "template_id": "template_3c5287bd3e51b311dbe589db",
   "slug": "slowpaper",
   "name": "슬로페이퍼",
   "version": "1.0.0",
-  "description": "책을 고르는 손이 잠깐 멈추는 곳. 창가의 작은 의자에서 본 동네의 오후.",
-  "category": "media",
+  "description": "최신 글과 인기 글, 매거진 소개와 뉴스레터 구독을 갖춘 웹 매거진 템플릿입니다.",
+  "category": "content",
   "source_root": ".",
   "default_ref": "main",
   "manifest_path": "joripspace-template.json"
