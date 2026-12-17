@@ -1,7 +1,7 @@
 export const cmsConfig = {
   id: 'slowpaper',
-  name: 'Slowpaper · JoripCMS',
-  adminTitle: 'Slowpaper · JoripCMS',
+  name: 'Jorip Magazine · JoripCMS',
+  adminTitle: 'Jorip Magazine · JoripCMS',
   adminDescription: '홈페이지 운영 및 콘텐츠 관리',
   adminBaseUrl: 'https://slowpaper.joripspace.run/admin',
   emailDomain: 'slowpaper.joripspace.run',
