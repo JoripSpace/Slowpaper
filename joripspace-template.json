@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "slug": "slowpaper",
-  "name": "슬로페이퍼",
-  "version": "1.0.0",
-  "description": "책을 고르는 손이 잠깐 멈추는 곳. 창가의 작은 의자에서 본 동네의 오후.",
+  "name": "조립매거진",
+  "version": "1.0.1",
+  "description": "웹 매거진과 블로그를 위한 템플릿입니다. 최신 글과 인기 글을 주제별로 보여 주고 뉴스레터 구독 신청을 받으세요.",
   "category": "media",
   "source_root": ".",
   "default_ref": "main",
