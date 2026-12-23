@@ -21,7 +21,8 @@ aside a:hover{text-decoration:underline;text-underline-offset:3px}
 
 /* header */
 header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:14px var(--side);background:var(--tang);color:var(--ink)}
-.logo{font-size:clamp(30px,3.2vw,48px);font-weight:900;letter-spacing:-.065em;line-height:1;margin-right:auto}
+.logo img{width:40px;height:40px;border-radius:8px}
+.logo{display:inline-flex;align-items:center;gap:8px;font-size:clamp(30px,3.2vw,48px);font-weight:900;letter-spacing:-.065em;line-height:1;margin-right:auto}
 #links{display:flex;gap:8px}
 #links a,header .cta{display:inline-flex;align-items:center;padding:8px 18px;border-radius:999px;font-size:15px;font-weight:800;line-height:1.4}
 #links a{background:#fff;color:var(--ink)}
@@ -97,7 +98,8 @@ dialog img{border-radius:0;margin-bottom:20px}
 @media(max-width:740px){
 html{scroll-padding-top:80px}
 header{padding:12px 5vw}
-.logo{font-size:30px}
+.logo{font-size:clamp(22px,7.5vw,30px)}
+.logo img{width:32px;height:32px}
 header .cta{display:none}
 #menu{display:block;min-width:44px;min-height:44px;font-size:26px;color:var(--ink)}
 #links{display:none;position:absolute;top:100%;left:0;width:100%;padding:8px 5vw 24px;background:var(--tang);border-bottom:2px solid var(--ink)}

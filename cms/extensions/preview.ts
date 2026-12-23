@@ -64,7 +64,7 @@ app.get('*', async c => {
         '읽기 전용 계정입니다. 가상 접수 내역과 체험 세션은 매일 자정에 초기화됩니다.',
         html`<form method="post" action="/admin"><button class="button full-button" type="submit">체험 관리자로 로그인</button></form>`))
     }
-  } else if (!['/', '/site.css', '/app.js', '/hero.webp', '/p0.webp', '/p1.webp', '/p2.webp',
+  } else if (!['/', '/site.css', '/logo.png', '/app.js', '/hero.webp', '/p0.webp', '/p1.webp', '/p2.webp',
     '/assets/admin.css', '/assets/admin.js', '/assets/admin-speculation-rules.json', '/assets/quill.js',
     '/api/cms/v1/forms/consultation'].includes(path)
     && !/^\/api\/cms\/v1\/boards\/(stories|popular|about)\/posts(?:\/[a-z0-9-]+)?$/.test(path)) return c.notFound()
